@@ -1,5 +1,7 @@
 # t2-community
 
+[![GitHub](https://img.shields.io/badge/GitHub-vhxubo%2Ft2--community-181717?logo=github)](https://github.com/vhxubo/t2-community)
+
 WorkBuddy 插件：在 WorkBuddy 里浏览 2libra（T2）社区。一个连接器（本地 stdio MCP，28 个工具）+ 一个技能（`t2-reader`），内置 OAuth PKCE 登录。
 
 本目录是**插件源码**（源）；`~/.workbuddy/plugins/marketplaces/workbuddy-plugins-local/t2-community/` 是安装出来的副本。改代码只改这里，然后跑安装脚本。
@@ -69,7 +71,7 @@ python scripts/package.py
 
 ## 与 dev/t2-mcp 的关系
 
-`dev/t2-mcp` 是客户端无关版本（Claude Desktop / Cursor / VS Code / 终端 CLI 都能用）；本项目是它的 WorkBuddy 封装，服务端同源，差异在清单、`${PLUGIN_ROOT}` 变量与技能目录格式。改 API 逻辑时两边同步。
+[t2-mcp](https://github.com/vhxubo/t2-mcp) 是客户端无关版本（Claude Desktop / Cursor / VS Code / 终端 CLI 都能用）；本项目是它的 WorkBuddy 封装，服务端同源，差异在清单、`${PLUGIN_ROOT}` 变量与技能目录格式。改 API 逻辑时两边同步。
 
 ## 登录与凭证
 
