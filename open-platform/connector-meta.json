@@ -1,0 +1,24 @@
+{
+  "name": "T2 社区",
+  "name_zh": "T2 社区",
+  "name_en": "T2 Community",
+  "description": "在 WorkBuddy 中浏览 T2（2libra）社区：首页与侧边栏全部列表、帖子回复与投票、用户主页与合集、收藏/书签/通知、金币与评分榜，内置 OAuth 登录。",
+  "description_zh": "在 WorkBuddy 中浏览 T2（2libra）社区：首页与侧边栏全部列表、帖子回复与投票、用户主页与合集、收藏/书签/通知、金币与评分榜，内置 OAuth 登录。",
+  "description_en": "Browse the T2 (2libra) community in WorkBuddy: home and all sidebar lists, replies and votes, user profiles and collections, favorites, bookmarks, notifications, coins and score boards, with built-in OAuth login.",
+  "source": "t2-community",
+  "type": "mcp",
+  "version": "2.2.1",
+  "examples_zh": [
+    "看看 T2 今天的热榜",
+    "T2 上关于 Rust 的最新帖子",
+    "登录 2libra 看我的动态",
+    "查一下 T2 的评分榜"
+  ],
+  "examples_en": [
+    "Show today's hot topics on T2",
+    "Latest T2 posts about Rust",
+    "Log in to 2libra and show my timeline",
+    "Show the T2 score board"
+  ],
+  "minWorkbuddyVersion": "5.0.0"
+}

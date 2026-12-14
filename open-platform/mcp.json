@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "t2-community": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${PLUGIN_ROOT}/server/t2_mcp.py"],
+      "cwd": "${PLUGIN_ROOT}",
+      "timeout": 30000
+    }
+  }
+}

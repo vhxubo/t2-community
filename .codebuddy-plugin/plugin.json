@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "t2-community",
+  "version": "2.3.0",
+  "description": "在 WorkBuddy 中浏览 T2 社区：侧边栏全部列表、帖子回复与投票、用户主页与合集、收藏/书签/通知、金币与评分榜；内置 OAuth PKCE 授权。",
+  "author": {
+    "name": "vhxubo",
+    "url": "https://vhxubo.com"
+  },
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "T2 社区",
+          "en": "T2 Community"
+        },
+        "description": {
+          "zh": "T2（即 2libra 社区）= Third Party 社区客户端。浏览首页、热议、新发表、最新评论、社区讨论、动态、评分榜、节点与标签；支持 OAuth 登录，说“登录 2libra”会调用 t2_login。",
+          "en": "T2 (2libra community) = Third Party community client. Browse home, hot, latest, comments, community, following, scores, nodes and tags with OAuth login; saying \"log in to 2libra\" calls t2_login."
+        }
+      },
+      "connectors": [
+        {
+          "id": "t2-community.t2",
+          "name": "t2",
+          "displayName": {
+            "zh": "T2 社区 API",
+            "en": "T2 Community API"
+          },
+          "description": {
+            "zh": "读取 2libra（T2）社区首页与侧边栏全部列表、帖子回复与参与者、用户主页与合集、收藏/书签/通知、金币余额与流水、评分榜与节点；内置 OAuth 应用配置，支持 PKCE 授权与按需补充权限。",
+            "en": "Read 2libra (T2) home and sidebar lists, replies, users, collections, favorites/bookmarks/notifications, coins and scores; built-in OAuth client with PKCE and on-demand scopes."
+          },
+          "provider": "t2"
+        }
+      ]
+    }
+  }
+}

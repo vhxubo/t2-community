@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "t2": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${PLUGIN_ROOT}/server/t2_mcp.py"],
+      "env": {
+        "T2_TOKEN_FILE": "${PLUGIN_DATA}/t2_tokens.bin",
+        "T2_DATA_DIR": "${PLUGIN_DATA}"
+      },
+      "cwd": "${PLUGIN_DATA}"
+    }
+  }
+}
